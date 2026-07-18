@@ -14,7 +14,7 @@ I made some important changes to the DSI method. First, I found it to be more co
 
 I did this primarily because this makes the secondary mirror collimation more straightforward, especially when using a large format camera. Look at this image made with my full-frame DSLR with my iOptron RC8 telescope, using the inside focus position:
 
-<img width="2402" height="1598" alt="secondary_mirror" src="https://github.com/user-attachments/assets/add2e309-c860-429d-985f-4acbde32b2c9" />
+<img width="1000" alt="secondary_mirror" src="https://github.com/user-attachments/assets/add2e309-c860-429d-985f-4acbde32b2c9" />
 
 In this particular case, the secondary mirror's optical axis (the orange dot) is not coinciding with the image center (the blue dot), so some collimation is needed (the secondary mirror screws need to be adjusted until the orange dot coincides with the blue dot). And one can easily see the important pattern here: stars near the optical axis are round, and become increasingly more elongated as you are moving away from the optical axis. Importantly, they are stretched in the way that they appear to be rotating around the optical axis. These are the properties which my collimation script is using to detect the current location of the optical axis.
 

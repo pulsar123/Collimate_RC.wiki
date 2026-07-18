@@ -4,6 +4,12 @@ Ritchey–Chrétien (RC) telescopes are excellent tools for astrophotography. Af
 
 The big part of it is due to the fact that people use wrong tools or methods for collimating these telescopes. This is in part because most of existing collimation tools or methods assume some form of geometric/mechanical perfection in these telescopes. Things like: assuming that the optical center coincides with the geometric center for the primary and secondary mirrors; assuming that the mirrors are located exactly at the center of the telescope tube; etc. These assumptions are not exactly true even for very expensive, research grade telescopes. And they are very much untrue for cheapest RC telescopes such as GSO and iOptron.
 
+I strongly believe that the only proper methods of collimating RC telescopes is the one using real stars (unless you have an access to an interferometric optical bench at a factory), and specifically methods which do not assume any geometric/mechanical perfection, and rely solely on the optical properties of the scope. The well known example of this is so called DSI method, [described in detail](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=http://www.deepskyinstruments.com/truerc/docs/DSI_Collimation_Procedure_Ver_1.0.pdf&ved=2ahUKEwi19tjzlNCVAxXSnysGHcxrPV4QFnoECBcQAQ&usg=AOvVaw1TQ8YAhohC9_gr_IRXBo3x) by Rich Simons from Deep Sky Instruments in 2011.
+
+The DSI method does work, and will result in a proper optical collimation of an RC scope, but it can be rather tricky or even frustrating, as you are dealing with out-of-focus images of real stars constantly deformed by the air turbulence (the seeing). I always wanted to come up with some form of automation when using this method, to make it much easier and more straightforward. 
+
+
+
 
 Poorly collimated primary mirror:
 

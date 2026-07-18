@@ -4,7 +4,7 @@ Ritchey–Chrétien (RC) telescopes are excellent tools for astrophotography. Af
 
 The big part of it is due to the fact that people use wrong tools or methods for collimating these telescopes. This is in part because most of existing collimation tools or methods assume some form of geometric/mechanical perfection in these telescopes. Things like: assuming that the optical center coincides with the geometric center for the primary and secondary mirrors; assuming that the mirrors are located exactly at the center of the telescope tube; etc. These assumptions are not exactly true even for very expensive, research grade telescopes. And they are very much untrue for cheapest RC telescopes such as GSO and iOptron.
 
-I strongly believe that the only proper methods of collimating RC telescopes is the one using real stars (unless you have an access to an interferometric optical bench at a factory), and specifically methods which do not assume any geometric/mechanical perfection, and rely solely on the optical properties of the scope. The well known example of this is so called DSI method, [described in detail](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=http://www.deepskyinstruments.com/truerc/docs/DSI_Collimation_Procedure_Ver_1.0.pdf&ved=2ahUKEwi19tjzlNCVAxXSnysGHcxrPV4QFnoECBcQAQ&usg=AOvVaw1TQ8YAhohC9_gr_IRXBo3x) by Rich Simons from Deep Sky Instruments in 2011.
+I strongly believe that the only proper methods of collimating RC telescopes are the ones using real stars (unless you have an access to an interferometric optical bench at a factory), and specifically methods which do not assume any geometric/mechanical perfection, and rely solely on the optical properties of the scope. The well known example of this is so called DSI method, [described in detail](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=http://www.deepskyinstruments.com/truerc/docs/DSI_Collimation_Procedure_Ver_1.0.pdf&ved=2ahUKEwi19tjzlNCVAxXSnysGHcxrPV4QFnoECBcQAQ&usg=AOvVaw1TQ8YAhohC9_gr_IRXBo3x) by Rich Simons from Deep Sky Instruments in 2011.
 
 The DSI method does work, and will result in a proper optical collimation of an RC scope, but it can be rather tricky or even frustrating, as you are dealing with out-of-focus images of real stars constantly deformed by the air turbulence (the seeing). I always wanted to come up with some form of automation when using this method, to make it much easier and more straightforward. 
 
@@ -18,14 +18,20 @@ I did this primarily because this makes the secondary mirror collimation more st
 
 In this particular case, the secondary mirror's optical axis (the orange dot) is not coinciding with the image center (the blue dot), so some collimation is needed (the secondary mirror screws need to be adjusted until the orange dot coincides with the blue dot). And one can easily see the important pattern here: stars near the optical axis are round, and become increasingly more elongated as you are moving away from the optical axis. Importantly, they are stretched in the way that they appear to be rotating around the optical axis. These are the properties which my collimation script is using to detect the current location of the optical axis.
 
+In terms of the primary mirror collimation, my script implements the original DSI approach, with the only correction being the image is taken from the inside focusing point (so the star is distorted in the opposite direction).
 
-Poorly collimated primary mirror:
+Here is example of a relatively bright out-of-focus star placed at the center of the image, using the inside focusing point, for a poorly collimated primary mirror:
 
 <img width="750" height="750" alt="image" src="https://github.com/user-attachments/assets/7d9b3df3-ca87-4d20-b631-5c6e70d206be" />
 
+The most informative part here is the fact that one side of the star image is significantly brighter than the opposite side. The direction of the asymmetry (the cyan arrow) can be used to figure out which primary mirror screws to adjust. The strength of the effect tells you how significant the adjustment should be.
 
-Well collimated primary mirror:
+With a well collimated primary mirror you should see a picture like this:
 
 <img width="750" height="750" alt="image" src="https://github.com/user-attachments/assets/c543264d-52b2-47c3-9cdf-c622de4efaba" />
+
+What you can also see here is how much the star image is distorted by the seeing. If no assistance scripts are used, figuring out which way to adjust the screws can be rather tricky and slow (lots of trial and error), especially as one is converging to a good collimation.
+
+A significant advantage of my script that it is much more accurate than eyeballing the star shape, as it computes averaged quantities using all the pixels from the star image. This minimizes the trial and error frustration, and allows you to move toward a perfect collimation with just a few steps (~4 steps in my experience).
 
 See the [the discussion on CloudyNights](https://www.cloudynights.com/forums/topic/1005012-rc-collimation-assistance-scripts).

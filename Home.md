@@ -114,10 +114,9 @@ The above iterative loop should be stopped once you are consistently getting the
   - If you are getting too few stars (ideally you want to have >100 faint stars), you may have to use a larger ISO/gain value during the secondary mirror collimation. If you are still getting too few stars (<50) at high ISO, you may have to look for a denser star field, or use a larger sensor camera.
 4. The cyan mirror points to the area where the script thinks the current optical axis is located. The orange dashed circle gives you an idea of how large the uncertainty of the optical axis detection is. (Typically, the more stars are detected, the smaller the orange circle becomes.) The number at the bottom ("displacement") tells you how far is the optical axis from the image center, in image height units. The numbers <0.1 typically mean a well collimated secondary mirror (but this will depend on how large your sensor is).
   - Occasionally the optical axis detection algorithm fails, by suggesting that the optical center is way outside the image, where in fact it is not the case. Simply repeat the exposure, may be first increasing the ISO value to get more stars.
-5. If the mirror requires collimation, find the screw (X, Y or Z) which is closest to either pointy side of the arrow, or the dashed rear side of the arrow.
+5. If the mirror requires collimation, find the screw (X, Y or Z) which is closest to either the pointy side of the arrow, or the dashed rear side of the arrow.
   - If the pointy side is the closest one to a screw, adjust the corresponding secondary mirror screw **CCW** (same rule as for the primary mirror). Don't use rotations > 1/8 of the full 360 degrees rotation, unless the collimation is way off (and even then, don't rotate by more than 1/4).
   - If it is the dashed rear end of the arrow which is closest to one of the three screws, adjust the corresponding secondary mirror screw **CW**.
-  - If either the front or the rear of the arrow is roughly at the same angle from two screws, adjust both screws by the same amount (use the CCW rotations in the vicinity of the pointy arrow end, and CW rotations near the dashed end of the arrow).
   - In my telescope, there is no danger of a secondary mirror creep, so all three screws can be adjusted. This may not be the case for your telescope - check your scope's manual.
 6. Go back to step #1.
 

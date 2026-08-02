@@ -56,7 +56,31 @@ I believe the same is true for a Mac computer (only the pip command is needed), 
 If you are using Windows, you can modify my script rc_collimate.bat to point the script to the folder where your image acquisition software is storing images. If you are (like myself) using NINA for taking images, the batch file just need a slight customization. The beauty of this script is that you do not need to run the script manually - just double-click on the batch file, and it will start processing the images in the predefined folder.
 
 
-**RC telescope collimation with the script**
+**RC telescope collimation**
+
+Collimation is an iterative process: you do one mirror (primary or secondary) first (in a few steps, until you get almost perfect collimation), then the other mirror, then the first one etc until the process converges. 
+
+It doesn't really matter which mirror to collimate first, but if you suspect it is mainly your primary mirror which needs a collimation (e.g. because you just washed it), then start from the primary mirror. The opposite is true as well - if the secondary mirror is the main suspect, start with it first.
+
+You need:
+* A clear night (up to an hour of your time)
+* The RC scope on a tracking mount (do no use active guiding)
+* An astro camera - the larger the sensor, the easier is the process. If you have a DSLR or more generally an interchangeable lens camera (Canon, Sony etc), use it. In addition to having a large sensor, you can use the Live View feature inside NINA (or other astro imaging software), which makes the process faster and more convenient.
+* A laptop to take images and operate your mount.
+
+Use Stellarium software (in advance) to find a suitable star field for collimation. The exact details depend on your telescope/camera combination. For my RC scope with Canon 6D DSLR I found that the central (brighter) star magnitude for your field should be ~6 mag. Pick it in some dense Milky Way field, so there would be hundreds of fainter stars in the field. The brighter star will be used for the primary lens collimation, the rest of the stars - for the secondary mirror collimation.
+
+*Primary mirror collimation"
+
+1. Focus your camera on stars
+2. Bring the star you chose to be the brighter star to the center of the frame. Use plate solving if needed. In NINA, turn on the Live View (if you are using a photo camera), enable the Crosshair feature (an icon in the top right corner of the image) inside the Imaging tab, and use your remote telescope controlling software (or a dedicated remote controller gadget) to bring the star exactly to the center of the frame.
+3. De-focus the scope by moving the camera closer to the scope until the bright star's donut becomes ~30 pixels across. In my setup (RC8 + Canon 6D) I had to move the camera inward by ~1.3mm. 
+4. Make sure the star is still exactly at the center (correct if needed).
+
+
+
+
+
 
 
 

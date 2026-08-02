@@ -123,4 +123,18 @@ The above iterative loop should be stopped once you are consistently getting the
 The above iterative loop should be stopped once you are consistently getting the displacement vector values <0.1, and the image center being within the orange circle.
 
 
+# Examples
+
+This is from my latest collimation session.
+
+I started with the following state (three images in a row, showing how the measurement change from image to image, due to the change in seeing etc):
+
+<img width="600" src="https://github.com/user-attachments/assets/4737b73c-94eb-4949-9760-7fa320c90dc8" />
+
+At the end, I had this well collimated state (again, showing three images in a row):
+
+<img width="600" src="https://github.com/user-attachments/assets/b5494a5d-a058-4aa8-b246-7fd32ae8afdf" />
+
+
+
 See the [the discussion on CloudyNights](https://www.cloudynights.com/forums/topic/1005012-rc-collimation-assistance-scripts).

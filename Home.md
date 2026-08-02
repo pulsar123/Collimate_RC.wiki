@@ -90,11 +90,11 @@ Use Stellarium software (in advance) to find a suitable star field for collimati
 
 4. The cyan arrow in the top image points in the direction where the star donut is brightest. The number at the bottom ("distortion") tells you how severe the asymmetry is. If the number is <0.1, your mirror is might be already very close to an ideal collimation. The distortions 0.1-0.5 are minor, 0.5-1.0 are moderate, and anything >1.0 suggests a severe mis-collimation.
 5. If the mirror requires collimation, find the screw (A or B) which is closest to either pointy side of the arrow, or the dashed rear side of the arrow.
-5a) If the pointy side is the closest one to either A or B, adjust the corresponding primary mirror screw **clockwise**. Don't use rotations > 1/8 of the full 360 degrees rotation, unless the collimation is way off (and even then, don't rotate by more than 1/4).
-5b) If it is the dashed rear end of the arrow which is closest to either A or B, adjust the corresponding primary mirror screw **counter clockwise**.
-5c) If either the front or the rear of the arrow is roughly at the same distance from A and B, adjust both A and B (use the clockwise rotations when dealing with the pointy arrow end, and counter clockwise rotations with the dashed end of the arrow).
-5d) **Never touch the screw "B"**, to prevent the primary mirror "creep".
-
+  a) If the pointy side is the closest one to either A or B, adjust the corresponding primary mirror screw **clockwise**. Don't use rotations > 1/8 of the full 360 degrees rotation, unless the collimation is way off (and even then, don't rotate by more than 1/4).
+  b) If it is the dashed rear end of the arrow which is closest to either A or B, adjust the corresponding primary mirror screw **counter clockwise**.
+  c) If either the front or the rear of the arrow is roughly at the same distance from A and B, adjust both A and B (use the clockwise rotations when dealing with the pointy arrow end, and counter clockwise rotations with the dashed end of the arrow).
+  d) **Never touch the screw "B"**, to prevent the primary mirror "creep".
+6. 
 
 
 

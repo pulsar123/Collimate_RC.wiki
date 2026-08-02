@@ -70,7 +70,7 @@ You need:
 
 Use Stellarium software (in advance) to find a suitable star field for collimation. The exact details depend on your telescope/camera combination. For my RC scope with Canon 6D DSLR I found that the central (brighter) star magnitude for your field should be ~6 mag. Pick it in some dense Milky Way field, so there would be hundreds of fainter stars in the field. The brighter star will be used for the primary lens collimation, the rest of the stars - for the secondary mirror collimation.
 
-*Primary mirror collimation"
+*Primary mirror collimation*
 
 1. Focus your camera on stars
 2. Bring the star you chose to be the brighter star to the center of the frame. Use plate solving if needed. In NINA, turn on the Live View (if you are using a photo camera), enable the Crosshair feature (an icon in the top right corner of the image) inside the Imaging tab, and use your remote telescope controlling software (or a dedicated remote controller gadget) to bring the star exactly to the center of the frame.

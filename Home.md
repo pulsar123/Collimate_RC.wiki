@@ -70,12 +70,16 @@ You need:
 
 Use Stellarium software (in advance) to find a suitable star field for collimation. The exact details depend on your telescope/camera combination. For my RC scope with Canon 6D DSLR I found that the central (brighter) star magnitude for your field should be ~6 mag. Pick it in some dense Milky Way field, so there would be hundreds of fainter stars in the field. The brighter star will be used for the primary lens collimation, the rest of the stars - for the secondary mirror collimation.
 
-*Primary mirror collimation*
+*Preliminary steps*
+* Focus your camera on stars
+* Bring the star you chose to be the brighter star to the center of the frame. Use plate solving if needed. In NINA, turn on the Live View (if you are using a photo camera), enable the Crosshair feature (an icon in the top right corner of the image) inside the Imaging tab, and use your remote telescope controlling software (or a dedicated remote controller gadget) to bring the star exactly to the center of the frame.
+* De-focus the scope by moving the camera closer to the scope until the bright star's donut becomes ~30 pixels across. In my setup (RC8 + Canon 6D) I had to move the camera inward by ~1.3mm. 
+* Make sure the star is still exactly at the center (correct if needed).
+* Choose the gain/ISO when your central star is not saturated when you take 15 seconds exposures. For my Canon 6D, it was the lowest ISO (100). If it is saturated even at the lowest gain/ISO setting, you may reduce the exposure somewhat (but don't go below 5 seconds), but ideally you better find another central star, a bit fainter, which will not saturate at 15 seconds exposures. The 15 seconds is usually the best exposure as it minimizes the impact of the seeing, while still being short enough that your mount unguided tracking doesn't distort the star shapes. If your tracking is not very good, you may have to use shorter exposures.
 
-1. Focus your camera on stars
-2. Bring the star you chose to be the brighter star to the center of the frame. Use plate solving if needed. In NINA, turn on the Live View (if you are using a photo camera), enable the Crosshair feature (an icon in the top right corner of the image) inside the Imaging tab, and use your remote telescope controlling software (or a dedicated remote controller gadget) to bring the star exactly to the center of the frame.
-3. De-focus the scope by moving the camera closer to the scope until the bright star's donut becomes ~30 pixels across. In my setup (RC8 + Canon 6D) I had to move the camera inward by ~1.3mm. 
-4. Make sure the star is still exactly at the center (correct if needed).
+*Primary mirror collimation*
+1. Make sure that the out-of-focus brighter star is exactly at the center of the image (correct if neded).
+2. 
 
 
 

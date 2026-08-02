@@ -70,6 +70,8 @@ You need:
 
 Use Stellarium software (in advance) to find a suitable star field for collimation. The exact details depend on your telescope/camera combination. For my RC scope with Canon 6D DSLR I found that the central (brighter) star magnitude for your field should be ~6 mag. Pick it in some dense Milky Way field, so there would be hundreds of fainter stars in the field. The brighter star will be used for the primary lens collimation, the rest of the stars - for the secondary mirror collimation.
 
+Read your scope manual, in regard what is the proper procedure for adjusting the collimation screws, both for the primary and the secondary mirrors. In my telescope, one first has to unscrew the locking (small black) screws, before making any adjustments to the collimation (larger silver) screws. For my secondary mirror, an adjustment of one screw should be accompanied by an opposite adjustment for the other two screws.
+
 ## Preliminary steps
 * Rotate your camera until one of the three primary mirror screws ("B") is at the bottom of the image (when viewed landscape), with the other two screws ("A" and "C") are at the top symmetrically on the left and right side. You don't need to be very precise (5-10 degrees accuracy is all that is needed). This is quite easy with a photo camera, as it is clear which way the sensor is oriented. 
 * In my telescope (iOptron RC8), in this camera orientation, the secondary mirror screws (when viewed from behind the scope) are oriented as follows: the screw "X" is at the top, and the screws "Y" and "Z" are symmetric at the bottom, on the left and right sides. If in your scope the secondary mirror screws are oriented differently, you will need to adjust the parameter ANGLE_SECOND near the top of the python script until you get the correct setup (the parameter is in angular degrees, clockwise).
@@ -106,12 +108,13 @@ The above iterative loop should be stopped once you are consistently getting the
 
 <img width="800" src="https://github.com/user-attachments/assets/51548831-55bd-4376-8b01-88893b5cfea3" />
 
-  - If you are getting too few stars (ideally you want to have >100 faint stars), you may have to use a larger ISO/gain value during the primary mirror collimation. If you are still getting too few stars (<50), you may have to look fort a denser star field, or use a larger sensor camera.
+  - If you are getting too few stars (ideally you want to have >100 faint stars), you may have to use a larger ISO/gain value during the secondary mirror collimation. If you are still getting too few stars (<50) at high ISO, you may have to look for a denser star field, or use a larger sensor camera.
 4. The cyan mirror points to the area where the script thinks the current optical axis is located. The orange dashed circle gives you an idea of how large the uncertainty of the optical axis detection is. (Typically, the more stars are detected, the smaller the orange circle becomes.) The number at the bottom ("displacement") tells you how far is the optical axis from the image center, in image height units. The numbers <0.1 typically mean a well collimated secondary mirror (but this will depend on how large your sensor is).
+  - Occasionally the optical axis detection algorithm fails, by suggesting that the optical center is way outside the image, where in fact it is not the case. Simply repeat the exposure, may be first increasing the ISO value to get more stars.
 5. If the mirror requires collimation, find the screw (X, Y or Z) which is closest to either pointy side of the arrow, or the dashed rear side of the arrow.
   - If the pointy side is the closest one to a screw, adjust the corresponding secondary mirror screw **counter clockwise** (this is opposite to what you were doing for the primary mirror). Don't use rotations > 1/8 of the full 360 degrees rotation, unless the collimation is way off (and even then, don't rotate by more than 1/4).
   - If it is the dashed rear end of the arrow which is closest to one of the three screws, adjust the corresponding secondary mirror screw **clockwise**.
-  - If either the front or the rear of the arrow is roughly at the same distance from two screws, adjust both screws by the same amount (use the counter clockwise rotations when dealing with the pointy arrow end, and clockwise rotations with the dashed end of the arrow).
+  - If either the front or the rear of the arrow is roughly at the same angle from two screws, adjust both screws by the same amount (use the counter clockwise rotations when dealing with the pointy arrow end, and clockwise rotations with the dashed end of the arrow).
   - In my telescope, there is no danger of a secondary mirror creep, so all three screws can be adjusted. This may not be the case for your telescope - double check the scope's manual.
 6. Go back to step #1.
 

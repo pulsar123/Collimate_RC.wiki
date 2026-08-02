@@ -1,4 +1,4 @@
-**Under construction.**
+**Overview**
 
 Ritchey–Chrétien (RC) telescopes are excellent tools for astrophotography. After all, Hubble Space telescope, the Keck telescopes, and the ESO Very Large Telescope are all using this optical design ([the link](https://en.wikipedia.org/wiki/Ritchey%E2%80%93Chr%C3%A9tien_telescope)).  With a right flattener ([this inexpensive flattener](https://www.firstlightoptics.com/stellamira-telescopes/stellamira-2-adjustable-field-flattener-with-m48-adapter.html) works very well with my RC8 scope), they can provide a large field of view with almost no aberrations (chromatic, spherical, coma, or astigmatism). But they also have a reputation for being hard to tune (collimate). 
 
@@ -33,5 +33,27 @@ With a well collimated primary mirror you should see a picture like this:
 What you can also see here is how much the star image is distorted by the seeing. If no assistance scripts are used, figuring out which way to adjust the screws can be rather tricky and slow (lots of trial and error), especially as one is converging to a good collimation.
 
 A significant advantage of my script that it is much more accurate than eyeballing the star shape, as it computes averaged quantities using all the pixels from the star image. This minimizes the trial and error frustration, and allows you to move toward a perfect collimation with just a few steps (typically ~4 steps in my experience).
+
+
+** Installation ***
+
+I have been testing this script under Windows (both native, and under WSL), and under Linux. This should also work under MacOS, but the installation instructions may be slightly different.
+
+The following worked under WSL:
+ pip install rawpy numpy scipy scikit-image matplotlib astropy
+ sudo apt install python3-tk
+ sudo apt install -y nvidia-container-toolkit
+ pip install cupy-cuda13x
+
+Under native Windows, it should be sufficient just to execute the above "pip install" command.
+
+I believe the same is true for a Mac computer (only the pip command is needed), but I don't own a Mac. I tested it once on a someone else's Mac, and it worked.
+
+If you are using Windows, you can modify my script rc_collimate.bat to point the script to the folder where your image acquisition software is storing images. If you are (like myself) using NINA for taking images, the batch file just need a slight customization. The beauty of this script is that you do not need to run the script manually - just double-click on the batch file, and it will start processing the images in the predefined folder.
+
+
+** RC telescope collimation with the script **
+
+
 
 See the [the discussion on CloudyNights](https://www.cloudynights.com/forums/topic/1005012-rc-collimation-assistance-scripts).

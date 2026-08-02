@@ -73,7 +73,7 @@ Use Stellarium software (in advance) to find a suitable star field for collimati
 Read your scope manual, in regard what is the proper procedure for adjusting the collimation screws, both for the primary and the secondary mirrors. In my telescope, one first has to unscrew the locking (small black) screws, before making any adjustments to the collimation (larger silver) screws. For my secondary mirror, an adjustment of one screw should be accompanied by an opposite adjustment for the other two screws.
 
 ## Preliminary steps
-* Rotate your camera until one of the three primary mirror screws ("B") is at the bottom of the image (when viewed landscape), with the other two screws ("A" and "C") are at the top symmetrically on the left and right side. You don't need to be very precise (5-10 degrees accuracy is all that is needed). This is quite easy with a photo camera, as it is clear which way the sensor is oriented.
+* Rotate your camera until one of the three primary mirror screws ("B") is at the bottom of the image (when viewed landscape), with the other two screws ("C" and "A") are at the top symmetrically on the left and right side, respectively. You don't need to be very precise (5-10 degrees accuracy is all that is needed). This is quite easy with a photo camera, as it is clear which way the sensor is oriented.
 
 <img width="600" alt="primary" src="https://github.com/user-attachments/assets/01cfab21-20c7-4a4b-aa23-3af5dd128d0e" />
 

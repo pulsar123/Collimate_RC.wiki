@@ -40,9 +40,13 @@ A significant advantage of my script that it is much more accurate than eyeballi
 I have been testing this script under Windows (both native, and under WSL), and under Linux. This should also work under MacOS, but the installation instructions may be slightly different.
 
 The following worked under WSL:
+
 `pip install rawpy numpy scipy scikit-image matplotlib astropy
+
  sudo apt install python3-tk
+
  sudo apt install -y nvidia-container-toolkit
+
  pip install cupy-cuda13x`
 
 Under native Windows, it should be sufficient just to execute the above "pip install" command.

@@ -127,9 +127,11 @@ The above iterative loop should be stopped once you are consistently getting the
 
 This is from my latest collimation session.
 
-I started with the following state (three images in a row, showing how the measurement change from image to image, due to the change in seeing etc):
+I started with the following state (three images in a row, showing how the measurements change from image to image, due to the change in seeing etc):
 
 <img width="600" src="https://github.com/user-attachments/assets/4737b73c-94eb-4949-9760-7fa320c90dc8" />
+
+
 
 At the end, I had this well collimated state (again, showing three images in a row):
 

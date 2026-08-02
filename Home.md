@@ -8,19 +8,19 @@ I strongly believe that the only proper methods of collimating RC telescopes are
 
 The DSI method does work, and will result in a proper optical collimation of an RC scope, but it can be rather tricky or even frustrating, as you are dealing with out-of-focus images of real stars constantly deformed by the air turbulence (the seeing). I always wanted to come up with some form of automation when using this method, to make it much easier and more straightforward. 
 
-And that's what you have here. With me providing the detailed algorithm and Claude.ai doing the low level programming in Python, the outcome is the Python script which partially automates collimation of both primary and secondary mirrors of RC telescopes, using out-o-focus images of real stars.
+And that's what you have here. With me providing the detailed algorithm and Claude.ai doing the low level programming in Python, the outcome is the Python script which partially automates collimation of both primary and secondary mirrors of RC telescopes, using out-of-focus images of real stars.
 
-I made some important changes to the DSI method. First, I found it to be more convenient to work with inside focusing point (focuser is moved closer to the telescope, from the perfect focus position), versus the DSI's outside focusing point choice.
+I made some important changes to the DSI method. First, I found it to be more convenient to work with an inside focusing point (focuser is moved closer to the telescope, relative to the perfect focus position), versus the DSI's outside focusing point choice.
 
-I did this primarily because this makes the secondary mirror collimation more straightforward, especially when using a large format camera. Look at this image made with my full-frame DSLR with my iOptron RC8 telescope, using the inside focus position:
+I did this primarily because this makes the secondary mirror collimation more straightforward, especially when using a large sensor camera. Look at this image made with my full-frame DSLR with my iOptron RC8 telescope, using the inside focus position:
 
 <img width="1000" alt="secondary_mirror" src="https://github.com/user-attachments/assets/add2e309-c860-429d-985f-4acbde32b2c9" />
 
-In this particular case, the secondary mirror's optical axis (the orange dot) is not coinciding with the image center (the blue dot), so some collimation is needed (the secondary mirror screws need to be adjusted until the orange dot coincides with the blue dot). And one can easily see the important pattern here: stars near the optical axis are round, and become increasingly more elongated as you are moving away from the optical axis. Importantly, they are stretched in the way that they appear to be rotating around the optical axis. Also, if you look closer, stretched stars near the edge of the frame are asymmetric, with the brighter side always facing the optical axis point. These are the properties which my collimation script is using to detect the current location of the optical axis.
+In this particular case, the secondary mirror's optical axis (the orange dot) is not coinciding with the image center (the blue dot), so some collimation is needed (the secondary mirror screws need to be adjusted until the orange dot coincides with the blue dot). And one can easily see the important pattern here: stars near the optical axis are round, and become increasingly more elongated as you are moving away from the optical axis. Importantly, they are stretched in the way that they appear to be spinning around the optical axis. Also, if you look closer, stretched stars near the edges of the frame are asymmetric, with the brighter side always facing the optical axis point. These are the properties which my collimation script is using to detect the current location of the optical axis.
 
 In terms of the primary mirror collimation, my script implements the original DSI approach, with the only correction being the image is taken from the inside focusing point (so the star is distorted in the opposite direction).
 
-Here is example of a relatively bright out-of-focus star placed at the center of the image, using the inside focusing point, for a poorly collimated primary mirror:
+Here is an example of a relatively bright out-of-focus star placed at the center of the image, using the inside focusing point, for a poorly collimated primary mirror:
 
 <img width="750" height="750" alt="image" src="https://github.com/user-attachments/assets/7d9b3df3-ca87-4d20-b631-5c6e70d206be" />
 
@@ -32,6 +32,6 @@ With a well collimated primary mirror you should see a picture like this:
 
 What you can also see here is how much the star image is distorted by the seeing. If no assistance scripts are used, figuring out which way to adjust the screws can be rather tricky and slow (lots of trial and error), especially as one is converging to a good collimation.
 
-A significant advantage of my script that it is much more accurate than eyeballing the star shape, as it computes averaged quantities using all the pixels from the star image. This minimizes the trial and error frustration, and allows you to move toward a perfect collimation with just a few steps (~4 steps in my experience).
+A significant advantage of my script that it is much more accurate than eyeballing the star shape, as it computes averaged quantities using all the pixels from the star image. This minimizes the trial and error frustration, and allows you to move toward a perfect collimation with just a few steps (typically ~4 steps in my experience).
 
 See the [the discussion on CloudyNights](https://www.cloudynights.com/forums/topic/1005012-rc-collimation-assistance-scripts).

@@ -41,13 +41,13 @@ I have been testing this script under Windows (both native, and under WSL), and 
 
 The following worked under WSL:
 
-`pip install rawpy numpy scipy scikit-image matplotlib astropy
+`pip install rawpy numpy scipy scikit-image matplotlib astropy`
 
- sudo apt install python3-tk
+`sudo apt install python3-tk`
 
- sudo apt install -y nvidia-container-toolkit
+`sudo apt install -y nvidia-container-toolkit`
 
- pip install cupy-cuda13x`
+`pip install cupy-cuda13x`
 
 Under native Windows, it should be sufficient just to execute the above "pip install" command.
 

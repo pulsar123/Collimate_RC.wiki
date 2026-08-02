@@ -35,7 +35,7 @@ What you can also see here is how much the star image is distorted by the seeing
 A significant advantage of my script that it is much more accurate than eyeballing the star shape, as it computes averaged quantities using all the pixels from the star image. This minimizes the trial and error frustration, and allows you to move toward a perfect collimation with just a few steps (typically ~4 steps in my experience).
 
 
-** Installation ***
+**Installation**
 
 I have been testing this script under Windows (both native, and under WSL), and under Linux. This should also work under MacOS, but the installation instructions may be slightly different.
 
@@ -52,7 +52,7 @@ I believe the same is true for a Mac computer (only the pip command is needed), 
 If you are using Windows, you can modify my script rc_collimate.bat to point the script to the folder where your image acquisition software is storing images. If you are (like myself) using NINA for taking images, the batch file just need a slight customization. The beauty of this script is that you do not need to run the script manually - just double-click on the batch file, and it will start processing the images in the predefined folder.
 
 
-** RC telescope collimation with the script **
+**RC telescope collimation with the script**
 
 
 

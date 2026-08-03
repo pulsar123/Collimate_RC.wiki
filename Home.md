@@ -150,8 +150,13 @@ To see the full list of the command line arguments, run the script without any a
 
 * **--cutoff value**: the lower cutoff for the pixel brightness, to separate the signal (stars) from the noise, in the units of the std of the noise. A good initial value is 2. Increase it to 3-4 if you are getting too many fake stars (noise artifacts). You can decrease it a bit (may be down to 1.5) if you are getting too few stars in your image, but you will be at risk of getting lots of fake stars.
 * **--star_edge value**: the relative brightness (in the brightest pixel units for the star) of the contour to draw around each star. The good value is 0.2. When the value is lower, the contours will get larger, but also more round, and more noisy. With the larger value, the contours will be more compact.
-* ""input"": the last argument. Should either be an image name (optionally with the path), or a folder (directory) name. In the latter case, the script will continuously monitor that folder, and update the plot every time a new image is added to the folder.
+* **input**: the last argument. Should either be an image name (optionally with the path), or a folder (directory) name. In the latter case, the script will continuously monitor that folder, and update the plot every time a new image is added to the folder.
 * **--secondary**: will plot the secondary mirror plot at the bottom. Normally should always be used.
+* **--output OUTPUT**: the name of the output PNG file containing the plot. If not used, the default image name is collimation.png.
+* **--no-show**: do not open a pop-up window; only save --output image file
+* **--poll-interval POLL_INTERVAL**: poll interval for the watched folder in seconds (1 second by default)
+* **--log-file LOG_FILE**: path to the stdout log file (default: alongside --output, or inside the watched folder)
+* **--bias BIAS**: the camera bias value. Normally this is derived automatically from the input images (FITS, CR2 etc). Use this argument to override the value from the camera, or if the image file contains no bias information. The BIAS values are in the range 0..65,535. This parameter is very important - if it is incorrect, you may end up getting no stars in the plot (100% of the pixels masked).
 
 
 # Additional info

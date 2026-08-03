@@ -93,7 +93,7 @@ Read your scope manual, in regards to what is the proper procedure for adjusting
 
 <img width="400" src="https://github.com/user-attachments/assets/3f8248ac-ec0c-4989-af4e-ce2946e8bcc9" />
 
-4. The cyan arrow in the top image points in the direction where the star donut is brightest. The number at the bottom ("distortion") tells you how severe the asymmetry is. If the number is <0.1, your mirror is might be already very close to an ideal collimation. The distortions 0.1-0.5 are minor, 0.5-1.0 are moderate, and anything >1.0 suggests a severe mis-collimation.
+4. The cyan arrow in the top image points in the direction where the star donut is brightest. The number at the bottom ("distortion") tells you how severe the asymmetry is. If the number is <0.1, your mirror might be already very close to an ideal collimation. The distortions 0.1-0.5 are minor, 0.5-1.0 are moderate, and anything >1.0 suggests a severe mis-collimation.
 5. You may want to take another image or two, to see if you are getting a consistent picture (similar values of the distortion, and the arrow is pointing roughly in the same direction.)
 6. If the mirror requires collimation, find the screw (A or C) which is closest to either pointy side of the arrow, or the dashed rear side of the arrow.
   - If the pointy side is the closest one to either A or C, adjust the corresponding primary mirror screw **counterclockwise** (CCW). Don't use rotations > 1/8 of the full 360 degrees rotation, unless the collimation is way off (and even then, don't rotate by more than 1/4).

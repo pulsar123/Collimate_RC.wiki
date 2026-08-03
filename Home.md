@@ -148,12 +148,9 @@ At the end, I had this well collimated state (again, showing three images in a r
 
 To see the full list of the command line arguments, run the script without any arguments. For the detailed description of the arguments, run the script with "-h".
 
-There are three obligatory command line arguments:
-* **--cutoff value**: the lower cutoff for the pixel brightness, to separate the signal (stars) from the noise, in the units of the std of the noise. A good initial value is 2. Increase it to 3-4 if you are getting too many fake stars (noise artifacts). You can decrease it a bit (may be down to 1.5) if you are getting too few stars in your image, but you will be at risk getting lots of fake stars.
-* **--star_edge**: the relative brightness (in the brightest pixel units) of the contour to draw around each star. The good value is 0.2. When the value is lower, the contours will get larger, but also more round, and more noisy. With the larger value, the contours will be more compact.
+* **--cutoff value**: the lower cutoff for the pixel brightness, to separate the signal (stars) from the noise, in the units of the std of the noise. A good initial value is 2. Increase it to 3-4 if you are getting too many fake stars (noise artifacts). You can decrease it a bit (may be down to 1.5) if you are getting too few stars in your image, but you will be at risk of getting lots of fake stars.
+* **--star_edge value**: the relative brightness (in the brightest pixel units for the star) of the contour to draw around each star. The good value is 0.2. When the value is lower, the contours will get larger, but also more round, and more noisy. With the larger value, the contours will be more compact.
 * ""input"": the last argument. Should either be an image name (optionally with the path), or a folder (directory) name. In the latter case, the script will continuously monitor that folder, and update the plot every time a new image is added to the folder.
-
-Optional arguments:
 * **--secondary**: will plot the secondary mirror plot at the bottom. Normally should always be used.
 
 

@@ -100,6 +100,7 @@ Read your scope manual, in regards to what is the proper procedure for adjusting
   - If it is the dashed rear end of the arrow which is closest to either A or C, adjust the corresponding primary mirror screw **clockwise** (CW).
   - If either the front or the rear of the arrow is roughly at the same distance from A and C, adjust both A and C by the same amount (use the CCW rotations when dealing with the pointy arrow end, and CW rotations with the dashed end of the arrow).
   - **Never touch the screw "B"**, to prevent the primary mirror "creep".
+    - In the picture shown above, one would think that the screw "B" is the one to be rotated, CW (because it is closer to the arrow end than the arrow's head is to A). But we are not touching B, so the correct step is to rotate A CCW. The distortion is moderate, so I'd rotate by 1/8 of the full turn.
 7. Go back to step #1.
 
 The above iterative loop should be stopped once you are consistently getting the distortion under 0.1.

@@ -49,9 +49,9 @@ The following worked under WSL:
 
 `pip install cupy-cuda13x`
 
-Under native Windows, it should be sufficient just to execute the above "pip install" command.
+Under native Windows, it should be sufficient just to execute the first "pip install" command.
 
-I believe the same is true for a Mac computer (only the pip command is needed), but I don't own a Mac. I tested it once on a someone else's Mac, and it worked.
+I believe the same is true for a Mac computer (only the first pip command is needed), but I don't own a Mac. I tested it once on a someone else's Mac, and it worked.
 
 If you are using Windows, you can modify my script rc_collimate.bat to point the script to the folder where your image acquisition software is storing images. If you are (like myself) using NINA for taking images, the batch file just need a slight customization. The beauty of this script is that you do not need to run the script manually - just double-click on the batch file, and it will start processing the images in the predefined folder.
 

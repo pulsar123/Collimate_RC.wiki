@@ -90,6 +90,11 @@ Read your scope manual, in regards to what is the proper procedure for adjusting
 
 `python collimate_rc.py --cutoff 2 --secondary --star_edge 0.2 PATH_TO_THE_IMAGE_FOLDER`
 
+For both primary and secondary mirror plots, the following rule applies: a screw closest to the cyan arrow head should be turned counterclockwise, and a screw closest to the dashed end of the cyan arrow should be turned clockwise:
+
+<img width="385" height="258" alt="screw_diagram" src="https://github.com/user-attachments/assets/99e26213-2007-46fa-850f-3d91b311fb78" />
+
+
 ## Primary mirror collimation
 1. Make sure that the out-of-focus brighter star is exactly at the center of the image (use LiveView; correct using the mount's controls if needed).
 2. Take an exposure (15 seconds, or another value if 15 seconds doesn't work for you).

@@ -43,9 +43,13 @@ The script works well even if parts of your image have server vignetting.
 
 I have been testing this script under Windows (both native, and under WSL), and under Linux. This should also work under MacOS, but the installation instructions may be slightly different.
 
-The following worked under WSL:
+**Make sure Python is installed on your computer, and both python and the bundled tool pip can be run from a terminal window.**
+
+In a native Windows environment, open the terminal (cmd) and run the following command:
 
 `pip install rawpy numpy scipy scikit-image matplotlib astropy`
+
+If you are using WSL under Windows, in addition run the following commands (the last two commands are optional, they enable GPU acceleration, which can make the code slightly faster):
 
 `sudo apt install python3-tk`
 
@@ -53,11 +57,9 @@ The following worked under WSL:
 
 `pip install cupy-cuda13x`
 
-Under native Windows, it should be sufficient just to execute the first "pip install" command.
-
 I believe the same is true for a Mac computer (only the first pip command is needed), but I don't own a Mac. I tested it once on a someone else's Mac, and it worked.
 
-If you are using Windows, you can modify my script rc_collimate.bat to point the script to the folder where your image acquisition software is storing images. If you are (like myself) using NINA for taking images, the batch file just need a slight customization. The beauty of this script is that you do not need to run the script manually - just double-click on the batch file, and it will start processing the images in the predefined folder.
+If you are using Windows, and prefer not to run my script by typing commands into the terminal, you can use my script rc_collimate.bat to point the script to the folder where your image acquisition software is storing images, but **you have to customize it** (it will not work as provided.) If you are (like myself) using NINA for taking images, the batch file just needs a slight customization (you need to modify the folder name for the snapshots). The beauty of this script is that you do not need to run the script manually - just double-click on the batch file, and it will start processing the images in the predefined folder.
 
 
 # RC telescope collimation
@@ -84,8 +86,8 @@ Read your scope manual, in regards to what is the proper procedure for adjusting
 * In my telescope (iOptron RC8), in this camera orientation, the secondary mirror screws (when viewed from behind the scope) are oriented as follows: the screw "X" is at the top, and the screws "Z" and "Y" are symmetric at the bottom, on the left and right sides. If in your scope the secondary mirror screws are oriented differently, you will need to adjust the parameter ANGLE_SECOND near the top of the python script until you get the correct picture (the parameter is in angular degrees, measured clockwise).
 * Focus your camera on stars.
 * Bring the star you chose to be the brighter star to the center of the frame. Use plate solving if needed. In NINA, turn on the Live View (if you are using a photo camera), enable the Crosshair feature (an icon in the top right corner of the image) inside the Imaging tab, and use your remote telescope controlling software (or a dedicated remote controller gadget) to bring the star exactly to the center of the frame.
-* De-focus the scope by moving the camera **closer** to the scope until the bright star's donut becomes ~30 pixels across. In my setup (RC8 + Canon 6D) I had to move the camera inward by ~1.3mm. 
-* Choose the gain/ISO when your central star is not saturated when you take 15 seconds exposures. For my Canon 6D, it was the lowest ISO (100). If it is saturated even at the lowest gain/ISO setting, you may reduce the exposure somewhat (but don't go below 5 seconds), but ideally you better find another central star, a bit fainter, which will not saturate at 15 seconds exposures. The 15 seconds is usually the best exposure as it minimizes the impact of the seeing, while still being short enough that your mount unguided tracking doesn't distort the star shapes. If your tracking is not very good, you may have to use shorter exposures though.
+* De-focus the scope by moving the camera **closer** to the scope until the bright star's donut becomes **~30 pixels across**. In my setup (RC8 + Canon 6D) I had to move the camera inward by ~1.3mm. If your star donuts are significantly larger, you will get fewer stars, and this will make the secondary mirror collimation less reliable. 
+* For the primary mirror collimation, choose the gain/ISO when your central star is not saturated when you take 15 seconds exposures. For my Canon 6D, it was the lowest ISO (100). If it is saturated even at the lowest gain/ISO setting, you may reduce the exposure somewhat (but don't go below 5 seconds), but ideally you better find another central star, a bit fainter, which will not saturate at 15 seconds exposures. The 15 seconds is usually the best exposure as it minimizes the impact of the seeing, while still being short enough that your mount unguided tracking doesn't distort the star shapes. If your tracking is not very good, you may have to use shorter exposures though. Important: during the secondary mirror collimation, you can (and probably should) increase the gain / ISO setting for your camera, to increase the number of stars visible in the image. **It is ok if the central star gets saturated during the secondary mirror collimation.**
 * Double-click on the rc_collimate.bat script (if you are using Windows). Alternatively, open a terminal window, and run the command like this
 
 `python collimate_rc.py --cutoff 2 --secondary --star_edge 0.2 PATH_TO_THE_IMAGE_FOLDER`

@@ -43,7 +43,7 @@ The script works well even if parts of your image have server vignetting.
 
 I have been testing this script under Windows (both native, and under WSL), and under Linux. This should also work under MacOS, but the installation instructions may be slightly different.
 
-**Make sure Python is installed on your computer, and both python and the bundled tool pip can be run from a terminal window.**
+**Make sure Python is installed on your computer, and both python and the bundled tool pip can be run from a terminal window.** For Windows, one can either use the Python from the Microsoft App store, or use [the official Python installer](https://www.python.org/downloads/). In both cases, the "pip" tool will also be installed.
 
 In a native Windows environment, open the terminal (cmd) and run the following command:
 

@@ -10,7 +10,7 @@ The DSI method does work, and will result in a proper optical collimation of an 
 
 And that's what you have here. With me providing the detailed algorithm and Claude.ai doing the low level programming in Python, the outcome is the Python script which partially automates collimation of both primary and secondary mirrors of RC telescopes, using out-of-focus images of real stars.
 
-I made some important changes to the DSI method. First, I found it to be more convenient to work with an inside focusing point (focuser is moved closer to the telescope, relative to the perfect focus position), versus the DSI's outside focusing point choice.
+I made an important change to the DSI method. Specifically, I found it to be more convenient to work with an inside focusing point (focuser is moved closer to the telescope, relative to the perfect focus position), versus the DSI's outside focusing point choice.
 
 I did this primarily because this makes the secondary mirror collimation more straightforward, especially when using a large sensor camera. Look at this image made with my full-frame DSLR with my iOptron RC8 telescope, using the inside focus position:
 
